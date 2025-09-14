@@ -2,6 +2,7 @@
 # To-Do App – Preliminary Assignment Submission
 Smart, simple to-do app built with React + TypeScript and Chakra UI. Create, edit, complete, and delete tasks with priority tags, due dates, and optional notes; view by All, Priority, Dates, or Status. Dark/light mode and localStorage persistence keep it fast, clean, and ready to use across sessions.
 
+![App Showcase]("public/mock_design.png")
 ## 🚀 Project Setup & Usage
 **How to install and run your project:**  
 - Run `npm install` to install all required dependencies  
