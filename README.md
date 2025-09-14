@@ -1,19 +1,15 @@
 [![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/YHSq4TPZ)
 # To-Do App – Preliminary Assignment Submission
-⚠️ Please complete **all sections marked with the ✍️ icon** — these are required for your submission.
-
-👀 Please Check ASSIGNMENT.md file in this repository for assignment requirements.
+Smart, simple to-do app built with React + TypeScript and Chakra UI. Create, edit, complete, and delete tasks with priority tags, due dates, and optional notes; view by All, Priority, Dates, or Status. Dark/light mode and localStorage persistence keep it fast, clean, and ready to use across sessions.
 
 ## 🚀 Project Setup & Usage
 **How to install and run your project:**  
-✍️  
-Example (replace with your actual steps)  
 - Run `npm install` to install all required dependencies  
 - To run in development mode, run `npm run dev`
 - To build, run `npm run build` then `npm run preview` 
 
 ## 🔗 Deployed Web URL or APK file
-✍️ https://todo-app-jade-tau-87.vercel.app/ 
+https://todo-app-jade-tau-87.vercel.app/ 
 
 
 ## 🎥 Demo Video
