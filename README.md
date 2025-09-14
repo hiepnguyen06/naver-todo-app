@@ -1,7 +1,7 @@
 [![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/YHSq4TPZ)
 # To-Do App – Preliminary Assignment Submission
 ![App Showcase](./public/mock_design.png)
-Smart, simple to-do app built with React + TypeScript and Chakra UI. Create, edit, complete, and delete tasks with priority tags, due dates, and optional notes; view by All, Priority, Dates, or Status. Dark/light mode and localStorage persistence keep it fast, clean, and ready to use across sessions.
+Smart, simple to-do app built with React + TypeScript and Chakra UI. 
 
 ## 🚀 Project Setup & Usage
 **How to install and run your project:**  
