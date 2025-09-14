@@ -14,13 +14,7 @@ https://todo-app-jade-tau-87.vercel.app/
 
 
 ## 🎥 Demo Video
-**Demo video link (≤ 2 minutes):**  
-📌 **Video Upload Guideline:** when uploading your demo video to YouTube, please set the visibility to **Unlisted**.  
-- “Unlisted” videos can only be viewed by users who have the link.  
-- The video will not appear in search results or on your channel.  
-- Share the link in your README so mentors can access it.  
-
-✍️ [Paste your video link here]
+https://www.youtube.com/watch?v=L9XoN9KpDWU
 
 
 ## 💻 Project Introduction
